@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.env
+assets/
+data/
+checkpoints/
+outputs/
+*.zip
+*.npz
+*.pt
+*.pth
+*.mp4
