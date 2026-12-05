@@ -1,0 +1,313 @@
+{
+  "schema": "g1.coursework.initial_conditions.v1",
+  "design_seed": 20261205,
+  "simulation_seed": 42,
+  "training_seeds": [
+    101,
+    102,
+    103
+  ],
+  "joint_pool": [
+    "left_hip_pitch",
+    "left_hip_roll",
+    "left_hip_yaw",
+    "left_knee",
+    "left_ankle_pitch",
+    "left_ankle_roll",
+    "right_hip_pitch",
+    "right_hip_roll",
+    "right_hip_yaw",
+    "right_knee",
+    "right_ankle_pitch",
+    "right_ankle_roll",
+    "waist_yaw",
+    "waist_roll",
+    "waist_pitch"
+  ],
+  "splits": {
+    "train": [
+      {
+        "id": "train_00",
+        "stratum": "nominal",
+        "seed": 42,
+        "offsets_rad": {}
+      },
+      {
+        "id": "train_01",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_pitch": 0.01
+        }
+      },
+      {
+        "id": "train_02",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_pitch": 0.024
+        }
+      },
+      {
+        "id": "train_03",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "waist_pitch": -0.013
+        }
+      },
+      {
+        "id": "train_04",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_hip_yaw": -0.043
+        }
+      },
+      {
+        "id": "train_05",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_yaw": -0.047
+        }
+      },
+      {
+        "id": "train_06",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_hip_pitch": 0.048
+        }
+      },
+      {
+        "id": "train_07",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_ankle_roll": -0.02,
+          "waist_yaw": -0.011
+        }
+      },
+      {
+        "id": "train_08",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_knee": 0.02,
+          "waist_roll": -0.022
+        }
+      },
+      {
+        "id": "train_09",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_roll": 0.012,
+          "right_hip_roll": -0.02
+        }
+      },
+      {
+        "id": "train_10",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "waist_roll": 0.042,
+          "waist_yaw": -0.036
+        }
+      },
+      {
+        "id": "train_11",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_ankle_roll": 0.036,
+          "right_hip_roll": -0.039
+        }
+      },
+      {
+        "id": "train_12",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_roll": -0.046,
+          "right_hip_yaw": -0.041
+        }
+      }
+    ],
+    "validation": [
+      {
+        "id": "validation_00",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "right_hip_pitch": 0.024
+        }
+      },
+      {
+        "id": "validation_01",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_knee": -0.049
+        }
+      },
+      {
+        "id": "validation_02",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "waist_pitch": 0.016,
+          "left_hip_yaw": -0.015
+        }
+      },
+      {
+        "id": "validation_03",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_knee": 0.041,
+          "left_ankle_roll": -0.035
+        }
+      }
+    ],
+    "test": [
+      {
+        "id": "test_00",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "right_ankle_pitch": 0.02
+        }
+      },
+      {
+        "id": "test_01",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_ankle_roll": 0.012
+        }
+      },
+      {
+        "id": "test_02",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_pitch": -0.017
+        }
+      },
+      {
+        "id": "test_03",
+        "stratum": "single_low",
+        "seed": 42,
+        "offsets_rad": {
+          "right_knee": -0.015
+        }
+      },
+      {
+        "id": "test_04",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_hip_pitch": 0.044
+        }
+      },
+      {
+        "id": "test_05",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_ankle_roll": -0.042
+        }
+      },
+      {
+        "id": "test_06",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_hip_pitch": 0.035
+        }
+      },
+      {
+        "id": "test_07",
+        "stratum": "single_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_pitch": -0.04
+        }
+      },
+      {
+        "id": "test_08",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_knee": 0.019,
+          "waist_roll": -0.018
+        }
+      },
+      {
+        "id": "test_09",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "waist_roll": 0.023,
+          "left_knee": 0.02
+        }
+      },
+      {
+        "id": "test_10",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "waist_roll": 0.017,
+          "left_hip_roll": 0.022
+        }
+      },
+      {
+        "id": "test_11",
+        "stratum": "double_low",
+        "seed": 42,
+        "offsets_rad": {
+          "left_hip_yaw": -0.017,
+          "left_hip_pitch": -0.013
+        }
+      },
+      {
+        "id": "test_12",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_hip_roll": 0.049,
+          "left_hip_roll": 0.038
+        }
+      },
+      {
+        "id": "test_13",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_knee": -0.049,
+          "waist_roll": -0.045
+        }
+      },
+      {
+        "id": "test_14",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "left_ankle_roll": -0.043,
+          "right_hip_roll": -0.045
+        }
+      },
+      {
+        "id": "test_15",
+        "stratum": "double_high",
+        "seed": 42,
+        "offsets_rad": {
+          "right_ankle_roll": 0.041,
+          "waist_pitch": -0.039
+        }
+      }
+    ]
+  }
+}
