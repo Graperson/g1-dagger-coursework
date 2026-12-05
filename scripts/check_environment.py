@@ -42,7 +42,9 @@ def main() -> None:
 
         # A zero command is used only to test the step API, not policy quality.
         action = torch.zeros((1, ACTION_DIM), device=session.raw.device)
-        with torch.inference_mode():
+        # MJLab can retain tensors created during a step. Keep them mutable
+        # for subsequent resets by disabling gradients without inference mode.
+        with torch.no_grad():
             obs_next, _, done, _ = session.env.step(action)
         if tuple(obs_next["actor"].shape) != tuple(obs["actor"].shape):
             raise RuntimeError("Observation shape changed after step")
