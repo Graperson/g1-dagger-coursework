@@ -1,0 +1,47 @@
+{
+  "schema": "g1.coursework.bc_collection_report.v1",
+  "manifest_sha256": "010aa1f4d5525a6def8d45ae6356ae5fd41ee5ff5cc04e1407478b7aa7489cb6",
+  "ls_iterations": 60,
+  "datasets": [
+    {
+      "motion": "karate",
+      "role": "train",
+      "episodes": 13,
+      "samples": 36777,
+      "successful_episodes": 13,
+      "reported_ls_warnings": 0,
+      "dataset": "outputs/bc/collection_v1/datasets/karate/train.npz",
+      "dataset_sha256": "288239fff5e4b63fdb8e277bb776f73700b086aad6f97f563d8060a4901be98f"
+    },
+    {
+      "motion": "karate",
+      "role": "validation",
+      "episodes": 4,
+      "samples": 11316,
+      "successful_episodes": 4,
+      "reported_ls_warnings": 0,
+      "dataset": "outputs/bc/collection_v1/datasets/karate/validation.npz",
+      "dataset_sha256": "1384eb3c317c08c16d463a164666962eef08b747742046a39f738681ee7b7026"
+    },
+    {
+      "motion": "dance",
+      "role": "train",
+      "episodes": 13,
+      "samples": 37869,
+      "successful_episodes": 13,
+      "reported_ls_warnings": 0,
+      "dataset": "outputs/bc/collection_v1/datasets/dance/train.npz",
+      "dataset_sha256": "e45d41e916f6768fb07e3f32c0f6b5c351c17dbe62eb5c9d8a89b9bb94c0b9b4"
+    },
+    {
+      "motion": "dance",
+      "role": "validation",
+      "episodes": 4,
+      "samples": 11652,
+      "successful_episodes": 4,
+      "reported_ls_warnings": 0,
+      "dataset": "outputs/bc/collection_v1/datasets/dance/validation.npz",
+      "dataset_sha256": "6716902daad05e61060fe37d8c7d23c9a54a24fb99063d486173f122d8bcea18"
+    }
+  ]
+}

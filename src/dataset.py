@@ -68,7 +68,8 @@ def _condition(record: dict) -> tuple:
 
 def _identity(meta: dict) -> tuple:
     return (meta["motion_sha256"], meta["expert_sha256"], meta["policy_dt_s"],
-            meta["reference_frames"], meta["device"], meta["torch_version"])
+            meta["reference_frames"], meta["device"], meta["torch_version"],
+            meta.get("ls_iterations"))
 
 
 def validate_dataset(dataset: ExpertDataset) -> None:
@@ -86,6 +87,9 @@ def validate_dataset(dataset: ExpertDataset) -> None:
         raise ValueError("Invalid reference timing")
     if not all(isinstance(meta.get(k), str) and meta[k] for k in ("device", "torch_version")):
         raise ValueError("Missing simulator environment information")
+    ls = meta.get("ls_iterations")
+    if ls is not None and (type(ls) is not int or ls < 1):
+        raise ValueError("Invalid solver line-search limit")
     obs = _matrix(dataset.observations, OBS_DIM, "observations")
     act = _matrix(dataset.expert_actions, ACTION_DIM, "expert_actions")
     n = len(obs)
@@ -138,6 +142,8 @@ def build_expert_dataset(rollouts: Sequence[Path | str], *, role: str) -> Expert
         episode = load_episode(path)
         run = episode.metadata
         source = run.get("provenance", {})
+        if source.get("purpose") == "solver_pilot" and role != "smoke":
+            raise ValueError(f"{path}: solver pilot is not training or validation data")
         if source.get("policy") != "expert":
             raise ValueError(f"{path}: only expert rollouts provide expert labels")
         if run["requested_steps"] != run["planned_full_steps"] or run["stop_reason"] not in {"reference_complete", "failure"}:
@@ -145,7 +151,8 @@ def build_expert_dataset(rollouts: Sequence[Path | str], *, role: str) -> Expert
         identity = {"motion_sha256": source.get("motion_sha256"),
                     "expert_sha256": source.get("checkpoint_sha256"),
                     "policy_dt_s": episode.dt, "reference_frames": run["reference_frames"],
-                    "device": source.get("device"), "torch_version": source.get("torch_version")}
+                    "device": source.get("device"), "torch_version": source.get("torch_version"),
+                    "ls_iterations": source.get("ls_iterations")}
         if meta is None:
             meta = {"schema": DATASET_SCHEMA, "role": role, "obs_dim": OBS_DIM,
                     "action_dim": ACTION_DIM, "joint_order": list(JOINT_ORDER), **identity}

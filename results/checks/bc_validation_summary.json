@@ -1,0 +1,199 @@
+{
+  "schema": "g1.coursework.bc_validation_summary.v1",
+  "source": "BC_EVAL_RESULT and terminal log reported from the CPU simulation run; raw trajectory files remain in outputs/bc/validation_v1 on the experiment machine",
+  "manifest_sha256": "2cafcfaf2926986039b77f9fc8238ddb228958d640ff3b94a709d19405eddb5a",
+  "role": "validation",
+  "ls_iterations": 60,
+  "policy_dt_s": 0.02,
+  "models": [
+    {
+      "motion": "karate",
+      "seed": 101,
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 5.105,
+      "min_duration_s": 4.92,
+      "max_duration_s": 5.5600000000000005,
+      "mean_matched_rmse_rad": 0.0732632240665824,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0,
+      "episode_steps": {
+        "validation_00": 246,
+        "validation_01": 278,
+        "validation_02": 246,
+        "validation_03": 251
+      }
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 13.135,
+      "min_duration_s": 9.56,
+      "max_duration_s": 14.540000000000001,
+      "mean_matched_rmse_rad": 0.07324819730529497,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0,
+      "episode_steps": {
+        "validation_00": 727,
+        "validation_01": 478,
+        "validation_02": 713,
+        "validation_03": 709
+      }
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 1.405,
+      "min_duration_s": 1.36,
+      "max_duration_s": 1.46,
+      "mean_matched_rmse_rad": 0.2260598154226561,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0,
+      "episode_steps": {
+        "validation_00": 73,
+        "validation_01": 72,
+        "validation_02": 68,
+        "validation_03": 68
+      }
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 10.700000000000001,
+      "min_duration_s": 10.16,
+      "max_duration_s": 11.620000000000001,
+      "mean_matched_rmse_rad": 0.09986107726571368,
+      "mean_matched_expert_rmse_rad": 0.09175979365882085,
+      "min_common_window_s": 6.96,
+      "reported_ls_warnings": 0,
+      "episode_steps": {
+        "validation_00": 508,
+        "validation_01": 513,
+        "validation_02": 538,
+        "validation_03": 581
+      }
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 14.63,
+      "min_duration_s": 13.66,
+      "max_duration_s": 15.8,
+      "mean_matched_rmse_rad": 0.08985236995006717,
+      "mean_matched_expert_rmse_rad": 0.09175979365882085,
+      "min_common_window_s": 6.96,
+      "reported_ls_warnings": 0,
+      "episode_steps": {
+        "validation_00": 683,
+        "validation_01": 697,
+        "validation_02": 790,
+        "validation_03": 756
+      }
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 9.445,
+      "min_duration_s": 6.96,
+      "max_duration_s": 11.72,
+      "mean_matched_rmse_rad": 0.10785263287713182,
+      "mean_matched_expert_rmse_rad": 0.09175979365882085,
+      "min_common_window_s": 6.96,
+      "reported_ls_warnings": 0,
+      "episode_steps": {
+        "validation_00": 536,
+        "validation_01": 586,
+        "validation_02": 419,
+        "validation_03": 348
+      }
+    }
+  ],
+  "expert": [
+    {
+      "motion": "karate",
+      "episodes": 4,
+      "successes": 4,
+      "success_rate_pct": 100.0,
+      "mean_duration_s": 56.58,
+      "std_duration_s": 0.0
+    },
+    {
+      "motion": "dance",
+      "episodes": 4,
+      "successes": 4,
+      "success_rate_pct": 100.0,
+      "mean_duration_s": 58.26,
+      "std_duration_s": 0.0
+    }
+  ],
+  "common_windows": [
+    {
+      "motion": "karate",
+      "condition_id": "validation_00",
+      "common_steps": 73,
+      "common_window_s": 1.46
+    },
+    {
+      "motion": "karate",
+      "condition_id": "validation_01",
+      "common_steps": 72,
+      "common_window_s": 1.44
+    },
+    {
+      "motion": "karate",
+      "condition_id": "validation_02",
+      "common_steps": 68,
+      "common_window_s": 1.36
+    },
+    {
+      "motion": "karate",
+      "condition_id": "validation_03",
+      "common_steps": 68,
+      "common_window_s": 1.36
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_00",
+      "common_steps": 508,
+      "common_window_s": 10.16
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_01",
+      "common_steps": 513,
+      "common_window_s": 10.26
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_02",
+      "common_steps": 419,
+      "common_window_s": 8.38
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_03",
+      "common_steps": 348,
+      "common_window_s": 6.96
+    }
+  ],
+  "interpretation": "Validation only; duration and completion summarize full attempts, while matched RMSE measures each policy against the reference over the common prefix. The log does not establish a specific physical cause of termination."
+}

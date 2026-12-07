@@ -8,7 +8,7 @@ from pathlib import Path
 
 import torch
 
-from src.environment import EnvironmentConfig, open_environment
+from src.environment import EnvironmentConfig, open_environment, verify_ls_iterations
 from src.policies import load_bc_policy, load_expert_policy
 from src.rollout import run_rollout, save_rollout
 
@@ -28,8 +28,14 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--max-steps", type=int, help="Short diagnostic run only")
+    parser.add_argument("--ls-iterations", type=int, help="Explicit numerical solver limit")
+    parser.add_argument("--solver-pilot", action="store_true", help="Mark diagnostic data, not for training")
     parser.add_argument("--offset", action="append", default=[], metavar="JOINT=RAD")
     args = parser.parse_args()
+    if args.solver_pilot and (args.expert is None or args.ls_iterations is None or args.max_steps is not None):
+        parser.error("Solver pilot requires an expert, explicit solver limit and full horizon")
+    if args.ls_iterations is not None and args.ls_iterations < 1:
+        parser.error("--ls-iterations must be positive")
     offsets = {}
     for item in args.offset:
         try:
@@ -52,7 +58,12 @@ def main() -> None:
                   "checkpoint": str(checkpoint), "checkpoint_sha256": sha256(checkpoint),
                   "policy": "expert" if args.expert is not None else "student",
                   "device": args.device, "torch_version": str(torch.__version__)}
-    with open_environment(EnvironmentConfig(args.motion, args.seed, args.device)) as session:
+    if args.solver_pilot:
+        provenance["purpose"] = "solver_pilot"
+    with open_environment(EnvironmentConfig(args.motion, args.seed, args.device,
+                                            args.ls_iterations)) as session:
+        if args.ls_iterations is not None:
+            provenance["ls_iterations"] = verify_ls_iterations(session.raw.sim, args.ls_iterations)
         policy = (load_expert_policy(session, args.expert) if args.expert is not None
                   else load_bc_policy(args.student, args.device))
         result = run_rollout(session, policy, seed=args.seed, offsets=offsets,

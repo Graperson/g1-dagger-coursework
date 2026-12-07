@@ -1,0 +1,453 @@
+{
+  "schema": "g1.coursework.dagger_round1_validation_report.v1",
+  "manifest_sha256": "8e5b56fd609f9b7c96f6b8135ca707d43561955330ff7e8ac59e156f1f01e435",
+  "role": "validation",
+  "ls_iterations": 60,
+  "models": [
+    {
+      "motion": "karate",
+      "seed": 101,
+      "method": "bc_initial",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 5.105,
+      "min_duration_s": 4.92,
+      "max_duration_s": 5.5600000000000005,
+      "mean_matched_rmse_rad": 0.0732632240665824,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 101,
+      "method": "bc_control",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 4.5600000000000005,
+      "min_duration_s": 4.44,
+      "max_duration_s": 4.7,
+      "mean_matched_rmse_rad": 0.07582165693151535,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 101,
+      "method": "dagger_full",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 15.18,
+      "min_duration_s": 14.42,
+      "max_duration_s": 15.44,
+      "mean_matched_rmse_rad": 0.07237715201877945,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "method": "bc_initial",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 13.135,
+      "min_duration_s": 9.56,
+      "max_duration_s": 14.540000000000001,
+      "mean_matched_rmse_rad": 0.07324819730529497,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "method": "bc_control",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 9.55,
+      "min_duration_s": 4.54,
+      "max_duration_s": 14.14,
+      "mean_matched_rmse_rad": 0.07407058710079908,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "method": "dagger_full",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 14.4,
+      "min_duration_s": 13.24,
+      "max_duration_s": 14.92,
+      "mean_matched_rmse_rad": 0.07328515207132835,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "method": "bc_initial",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 1.405,
+      "min_duration_s": 1.36,
+      "max_duration_s": 1.46,
+      "mean_matched_rmse_rad": 0.2260598154226561,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "method": "bc_control",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 1.7150000000000003,
+      "min_duration_s": 1.48,
+      "max_duration_s": 2.16,
+      "mean_matched_rmse_rad": 0.13330314872909868,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "method": "dagger_full",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 16.490000000000002,
+      "min_duration_s": 16.36,
+      "max_duration_s": 16.740000000000002,
+      "mean_matched_rmse_rad": 0.06925755236338421,
+      "mean_matched_expert_rmse_rad": 0.07125046425327286,
+      "min_common_window_s": 1.36,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "method": "bc_initial",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 10.7,
+      "min_duration_s": 10.16,
+      "max_duration_s": 11.620000000000001,
+      "mean_matched_rmse_rad": 0.09078654321989194,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "method": "bc_control",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 6.895,
+      "min_duration_s": 6.76,
+      "max_duration_s": 7.0600000000000005,
+      "mean_matched_rmse_rad": 0.107325152999627,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "method": "dagger_full",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 30.25,
+      "min_duration_s": 21.52,
+      "max_duration_s": 37.18,
+      "mean_matched_rmse_rad": 0.08846314130054518,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "method": "bc_initial",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 14.630000000000003,
+      "min_duration_s": 13.66,
+      "max_duration_s": 15.8,
+      "mean_matched_rmse_rad": 0.08751601176189765,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "method": "bc_control",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 13.57,
+      "min_duration_s": 12.42,
+      "max_duration_s": 14.64,
+      "mean_matched_rmse_rad": 0.08779006370232645,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "method": "dagger_full",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 29.080000000000002,
+      "min_duration_s": 23.06,
+      "max_duration_s": 34.980000000000004,
+      "mean_matched_rmse_rad": 0.08981072002813413,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "method": "bc_initial",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 9.445,
+      "min_duration_s": 6.96,
+      "max_duration_s": 11.72,
+      "mean_matched_rmse_rad": 0.09915334386901757,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "method": "bc_control",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 25.785,
+      "min_duration_s": 24.22,
+      "max_duration_s": 27.48,
+      "mean_matched_rmse_rad": 0.09009320376668242,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "method": "dagger_full",
+      "episodes": 4,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 23.415,
+      "min_duration_s": 21.66,
+      "max_duration_s": 26.740000000000002,
+      "mean_matched_rmse_rad": 0.08883605583400495,
+      "mean_matched_expert_rmse_rad": 0.0891813242272889,
+      "min_common_window_s": 6.76,
+      "reported_ls_warnings": 0
+    }
+  ],
+  "motion_summary": [
+    {
+      "motion": "karate",
+      "method": "bc_initial",
+      "episodes": 12,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 6.548333333333335,
+      "seed_mean_std_s": 5.996718547116692,
+      "mean_matched_rmse_rad": 0.1241904122648445,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "method": "bc_control",
+      "episodes": 12,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 5.275,
+      "seed_mean_std_s": 3.9661347682598986,
+      "mean_matched_rmse_rad": 0.09439846425380437,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "karate",
+      "method": "dagger_full",
+      "episodes": 12,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 15.356666666666667,
+      "seed_mean_std_s": 1.0561407734451573,
+      "mean_matched_rmse_rad": 0.07163995215116402,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "method": "bc_initial",
+      "episodes": 12,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 11.591666666666669,
+      "seed_mean_std_s": 2.705061613592811,
+      "mean_matched_rmse_rad": 0.09248529961693573,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "method": "bc_control",
+      "episodes": 12,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 15.416666666666666,
+      "seed_mean_std_s": 9.5794393538105,
+      "mean_matched_rmse_rad": 0.0950694734895453,
+      "reported_ls_warnings": 0
+    },
+    {
+      "motion": "dance",
+      "method": "dagger_full",
+      "episodes": 12,
+      "successes": 0,
+      "success_rate_pct": 0.0,
+      "mean_duration_s": 27.581666666666667,
+      "seed_mean_std_s": 3.655551713945973,
+      "mean_matched_rmse_rad": 0.0890366390542281,
+      "reported_ls_warnings": 0
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "motion": "karate",
+      "comparison": "dagger_full_minus_bc_initial",
+      "pairs": 12,
+      "mean_delta_s": 8.808333333333332,
+      "longer": 11,
+      "equal": 0,
+      "shorter": 1
+    },
+    {
+      "motion": "karate",
+      "comparison": "dagger_full_minus_bc_control",
+      "pairs": 12,
+      "mean_delta_s": 10.081666666666665,
+      "longer": 11,
+      "equal": 0,
+      "shorter": 1
+    },
+    {
+      "motion": "dance",
+      "comparison": "dagger_full_minus_bc_initial",
+      "pairs": 12,
+      "mean_delta_s": 15.99,
+      "longer": 12,
+      "equal": 0,
+      "shorter": 0
+    },
+    {
+      "motion": "dance",
+      "comparison": "dagger_full_minus_bc_control",
+      "pairs": 12,
+      "mean_delta_s": 12.165000000000001,
+      "longer": 9,
+      "equal": 0,
+      "shorter": 3
+    }
+  ],
+  "expert": [
+    {
+      "motion": "karate",
+      "episodes": 4,
+      "successes": 4,
+      "success_rate_pct": 100.0,
+      "mean_duration_s": 56.58,
+      "std_duration_s": 0.0
+    },
+    {
+      "motion": "dance",
+      "episodes": 4,
+      "successes": 4,
+      "success_rate_pct": 100.0,
+      "mean_duration_s": 58.26,
+      "std_duration_s": 0.0
+    }
+  ],
+  "expert_calls_round1": 36500,
+  "common_windows": [
+    {
+      "motion": "karate",
+      "condition_id": "validation_00",
+      "common_steps": 73,
+      "common_window_s": 1.46
+    },
+    {
+      "motion": "karate",
+      "condition_id": "validation_01",
+      "common_steps": 72,
+      "common_window_s": 1.44
+    },
+    {
+      "motion": "karate",
+      "condition_id": "validation_02",
+      "common_steps": 68,
+      "common_window_s": 1.36
+    },
+    {
+      "motion": "karate",
+      "condition_id": "validation_03",
+      "common_steps": 68,
+      "common_window_s": 1.36
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_00",
+      "common_steps": 353,
+      "common_window_s": 7.0600000000000005
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_01",
+      "common_steps": 347,
+      "common_window_s": 6.94
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_02",
+      "common_steps": 341,
+      "common_window_s": 6.82
+    },
+    {
+      "motion": "dance",
+      "condition_id": "validation_03",
+      "common_steps": 338,
+      "common_window_s": 6.76
+    }
+  ]
+}

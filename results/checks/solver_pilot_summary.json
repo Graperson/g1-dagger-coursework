@@ -1,0 +1,104 @@
+{
+  "schema": "g1.coursework.solver_pilot_summary.v1",
+  "source": "User-provided SOLVER_PILOT_RESULT console output, 2026-12-05; raw trajectories and logs not independently inspected here.",
+  "config_sha256": "a0e136a1f5e51d68834e18d89f606ca282ad02fe4fe67ecf1f9762f012e8d1ef",
+  "limits": [
+    20,
+    60
+  ],
+  "thresholds": {
+    "tracking_rmse_delta_rad": 0.01,
+    "trajectory_rmse_rad": 0.02,
+    "step_difference": 1
+  },
+  "pairs": [
+    {
+      "motion": "karate",
+      "condition_id": "train_00",
+      "seed": 42,
+      "offsets_rad": {},
+      "steps_each": 2829,
+      "duration_s_each": 56.58,
+      "success_each": true,
+      "stop_reason_each": "reference_complete",
+      "warnings_20": 6,
+      "warnings_60": 0,
+      "rmse_20_rad": 0.1307480545395878,
+      "rmse_60_rad": 0.13082251915798643,
+      "tracking_rmse_delta_rad": 7.446461839863416e-05,
+      "trajectory_rmse_rad": 0.0034830770830045674,
+      "wall_s_20": 15.539375063999614,
+      "wall_s_60": 16.797047365000253,
+      "screen_stable": true
+    },
+    {
+      "motion": "karate",
+      "condition_id": "train_12",
+      "seed": 42,
+      "offsets_rad": {
+        "left_hip_roll": -0.046,
+        "right_hip_yaw": -0.041
+      },
+      "steps_each": 2829,
+      "duration_s_each": 56.58,
+      "success_each": true,
+      "stop_reason_each": "reference_complete",
+      "warnings_20": 5,
+      "warnings_60": 0,
+      "rmse_20_rad": 0.13136765723090174,
+      "rmse_60_rad": 0.13140305478777667,
+      "tracking_rmse_delta_rad": 3.539755687492763e-05,
+      "trajectory_rmse_rad": 0.004533279646064866,
+      "wall_s_20": 15.551029004000156,
+      "wall_s_60": 15.477813352999874,
+      "screen_stable": true
+    },
+    {
+      "motion": "dance",
+      "condition_id": "train_00",
+      "seed": 42,
+      "offsets_rad": {},
+      "steps_each": 2913,
+      "duration_s_each": 58.26,
+      "success_each": true,
+      "stop_reason_each": "reference_complete",
+      "warnings_20": 11,
+      "warnings_60": 0,
+      "rmse_20_rad": 0.1103781474924342,
+      "rmse_60_rad": 0.11043990246129849,
+      "tracking_rmse_delta_rad": 6.175496886429155e-05,
+      "trajectory_rmse_rad": 0.004898697716365271,
+      "wall_s_20": 16.4645097850007,
+      "wall_s_60": 16.437341680999452,
+      "screen_stable": true
+    },
+    {
+      "motion": "dance",
+      "condition_id": "train_12",
+      "seed": 42,
+      "offsets_rad": {
+        "left_hip_roll": -0.046,
+        "right_hip_yaw": -0.041
+      },
+      "steps_each": 2913,
+      "duration_s_each": 58.26,
+      "success_each": true,
+      "stop_reason_each": "reference_complete",
+      "warnings_20": 9,
+      "warnings_60": 0,
+      "rmse_20_rad": 0.11041376919589849,
+      "rmse_60_rad": 0.11052545807344223,
+      "tracking_rmse_delta_rad": 0.00011168887754374468,
+      "trajectory_rmse_rad": 0.004750762241971999,
+      "wall_s_20": 16.398375525999654,
+      "wall_s_60": 16.3398896460003,
+      "screen_stable": true
+    }
+  ],
+  "decision": {
+    "ls_iterations": 60,
+    "scope": "All subsequent experiments use the same solver limit. Pilot screen only; not a general numerical convergence proof."
+  },
+  "all_pairs_stable": true,
+  "high_limit_no_reported_ls_warnings": true
+}

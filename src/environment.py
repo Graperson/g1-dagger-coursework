@@ -42,6 +42,7 @@ class EnvironmentConfig:
     motion_file: Path
     seed: int = 42
     device: str = "cpu"
+    ls_iterations: int | None = None
 
 
 @dataclass(frozen=True)
@@ -197,6 +198,28 @@ class TrackingEnvironment:
         return obs
 
 
+def configure_ls_iterations(mujoco_cfg, requested: int | None) -> None:
+    """Override only the line-search limit, before the simulator is created."""
+    if requested is None:
+        return
+    if type(requested) is not int or requested < 1:
+        raise ValueError("ls_iterations must be a positive integer")
+    if not hasattr(mujoco_cfg, "ls_iterations"):
+        raise RuntimeError("This MJLab version exposes no ls_iterations setting")
+    mujoco_cfg.ls_iterations = requested
+
+
+def verify_ls_iterations(sim, expected: int) -> int:
+    """Check both the compiled MuJoCo model and the active Warp model."""
+    mj_value = int(sim.mj_model.opt.ls_iterations)
+    wp_value = int(sim.wp_model.opt.ls_iterations)
+    if mj_value != expected or wp_value != expected:
+        raise RuntimeError(
+            f"Expected ls_iterations={expected}; MuJoCo={mj_value}, Warp={wp_value}"
+        )
+    return wp_value
+
+
 @contextmanager
 def open_environment(config: EnvironmentConfig) -> Iterator[TrackingEnvironment]:
     """Create one headless tracking environment and always release its resources."""
@@ -234,10 +257,15 @@ def open_environment(config: EnvironmentConfig) -> Iterator[TrackingEnvironment]
     motion.velocity_range = {}
     motion.joint_position_range = (0.0, 0.0)
 
+    # Apply an explicit numerical sensitivity setting before model compilation.
+    configure_ls_iterations(env_cfg.sim.mujoco, config.ls_iterations)
+
     # Use the same wrapper as the expert runner (including action clipping).
     raw = ManagerBasedRlEnv(cfg=env_cfg, device=config.device, render_mode=None)
     wrapped = None
     try:
+        if config.ls_iterations is not None:
+            verify_ls_iterations(raw.sim, config.ls_iterations)
         wrapped = RslRlVecEnvWrapper(raw, clip_actions=agent_cfg.clip_actions)
         require_joint_order(raw.scene["robot"].joint_names, "MJLab robot")
         if raw.action_manager.total_action_dim != ACTION_DIM:
