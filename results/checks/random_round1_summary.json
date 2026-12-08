@@ -1,0 +1,313 @@
+{
+  "schema": "g1.coursework.random_round_report.v1",
+  "round": 1,
+  "role": "train",
+  "beta": 0,
+  "ls_iterations": 60,
+  "manifest_sha256": "0e3b13cb81280083f3348aff497387a605b1c63dc6661c8c61e4560f052a2a7a",
+  "collection_ledger_sha256": "db42d3014dad37b1e782e4dfdec8961365d35b59911719fa23bce3d36268183d",
+  "selective_budget_report_sha256": "070b90b3b533fa38b5fde851b9d43b27ffa1d347a6d5b391205153eab9ac4fa1",
+  "episodes": 78,
+  "visited_states": 36500,
+  "expert_calls": 17279,
+  "labels": 17279,
+  "requested_budget": 17279,
+  "budget_shortfall": 0,
+  "all_budgets_matched": true,
+  "query_fraction": 0.4733972602739726,
+  "round1_expert_calls": 17279,
+  "round2_expert_calls": 0,
+  "cumulative_expert_calls": 17279,
+  "all_replays_ok": true,
+  "reported_ls_warnings": 0,
+  "models": [
+    {
+      "motion": "karate",
+      "seed": 101,
+      "episodes": 13,
+      "visited_states": 3818,
+      "expert_calls": 1899,
+      "labels": 1899,
+      "requested_budget": 1899,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.4973808276584599,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 1899,
+      "round2_expert_calls": 0,
+      "cumulative_expert_calls": 1899,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round1_v1/models/karate/seed_101/dagger_random/final.pt",
+          "checkpoint_sha256": "a3740c3516fdc7056f1d4f5a8be939ab91d61a856f5e02a3de5b3ca5c2ae99b0",
+          "parent_sha256": "37781affcd238ec77cede1faa73f569111cfa8c8d5538613f17ba8b2eb997c83",
+          "restored_validation_mse": 0.000513419374999726,
+          "wall_s": 5.98908716599999,
+          "base_samples": 36777,
+          "new_samples": 1899,
+          "train_samples": 38676,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00046284809709414715,
+            "train_mse": 0.003933268996339958,
+            "validation_mse": 0.0005325774149259414
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.0004432808870529481,
+            "train_mse": 0.0004770790202391073,
+            "validation_mse": 0.000513419374999726
+          }
+        }
+      ]
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "episodes": 13,
+      "visited_states": 8782,
+      "expert_calls": 7487,
+      "labels": 7487,
+      "requested_budget": 7487,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.8525392849009338,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 7487,
+      "round2_expert_calls": 0,
+      "cumulative_expert_calls": 7487,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round1_v1/models/karate/seed_102/dagger_random/final.pt",
+          "checkpoint_sha256": "24237c4015529c4c32ab7a077aa7b51f0b728be37ac3913da8a6a3a7c153489b",
+          "parent_sha256": "eed5d5d04f1823d15f9eb46965500a144a96bae1fc9f21288679765e12659ff1",
+          "restored_validation_mse": 0.0005324646756235005,
+          "wall_s": 6.135969210999974,
+          "base_samples": 36777,
+          "new_samples": 7487,
+          "train_samples": 44264,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00045630999387690505,
+            "train_mse": 0.0028251416316155665,
+            "validation_mse": 0.0005261039557125567
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.00045574386828049025,
+            "train_mse": 0.00043975367601139034,
+            "validation_mse": 0.0005324646756235005
+          }
+        }
+      ]
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "episodes": 13,
+      "visited_states": 1017,
+      "expert_calls": 612,
+      "labels": 612,
+      "requested_budget": 612,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.6017699115044248,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 612,
+      "round2_expert_calls": 0,
+      "cumulative_expert_calls": 612,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round1_v1/models/karate/seed_103/dagger_random/final.pt",
+          "checkpoint_sha256": "6e7c7d491e0ba05d184332230789b1d0b2159eda7b1d59ba0371ea397e1d4f0f",
+          "parent_sha256": "47d14240a3500820be6f202d6f405ee5c507270aa09387db282566c5a3147135",
+          "restored_validation_mse": 0.00046025609837060683,
+          "wall_s": 5.863946699999815,
+          "base_samples": 36777,
+          "new_samples": 612,
+          "train_samples": 37389,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00042518537959733785,
+            "train_mse": 0.004287233415096753,
+            "validation_mse": 0.0004941120634735871
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.0003885226594410809,
+            "train_mse": 0.0004084227994895704,
+            "validation_mse": 0.00046025609837060683
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "episodes": 13,
+      "visited_states": 7246,
+      "expert_calls": 2444,
+      "labels": 2444,
+      "requested_budget": 2444,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.33728953905603093,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 2444,
+      "round2_expert_calls": 0,
+      "cumulative_expert_calls": 2444,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round1_v1/models/dance/seed_101/dagger_random/final.pt",
+          "checkpoint_sha256": "12df3304fc6498fed400fff3cf3c5d75f2e4511fa33f5d0ad3172179fe4c4b16",
+          "parent_sha256": "07dffc974f17a67891b6b37c1ff960cf9253e4499f913073a9af66fc2122901c",
+          "restored_validation_mse": 0.0003725176716042708,
+          "wall_s": 6.119511845000034,
+          "base_samples": 37869,
+          "new_samples": 2444,
+          "train_samples": 40313,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0003050656131279865,
+            "train_mse": 0.0030063708216662177,
+            "validation_mse": 0.0003289604474356872
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.00035063634650015716,
+            "train_mse": 0.00041445729038107055,
+            "validation_mse": 0.0003725176716042708
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "episodes": 13,
+      "visited_states": 9564,
+      "expert_calls": 2093,
+      "labels": 2093,
+      "requested_budget": 2093,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.21884148891677122,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 2093,
+      "round2_expert_calls": 0,
+      "cumulative_expert_calls": 2093,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round1_v1/models/dance/seed_102/dagger_random/final.pt",
+          "checkpoint_sha256": "9923e85494583bbb0a3195e6362cce8ef89392d1e4e93b92798c46d81f5610df",
+          "parent_sha256": "1ee66d9e0fbe87245103801994275b52b8b779f1bad43539cc70c41b1642c683",
+          "restored_validation_mse": 0.0003262185264104742,
+          "wall_s": 6.114630803000182,
+          "base_samples": 37869,
+          "new_samples": 2093,
+          "train_samples": 39962,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0002980837273668204,
+            "train_mse": 0.0017336444577296928,
+            "validation_mse": 0.0003227791042777752
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.0003056560215591003,
+            "train_mse": 0.0003700307586509577,
+            "validation_mse": 0.0003262185264104742
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "episodes": 13,
+      "visited_states": 6073,
+      "expert_calls": 2744,
+      "labels": 2744,
+      "requested_budget": 2744,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.4518359953894286,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 2744,
+      "round2_expert_calls": 0,
+      "cumulative_expert_calls": 2744,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round1_v1/models/dance/seed_103/dagger_random/final.pt",
+          "checkpoint_sha256": "9bb350c3843b255d171a0250eb2fbfd6798730f79abb89b4aa05ae50dba232fc",
+          "parent_sha256": "8a43c66d946e01863d625b698ca54a6d1122e2799d488c3bdcc247000c5db200",
+          "restored_validation_mse": 0.0003446818472980689,
+          "wall_s": 6.116261976999795,
+          "base_samples": 37869,
+          "new_samples": 2744,
+          "train_samples": 40613,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00030800130622259586,
+            "train_mse": 0.0036497160598927157,
+            "validation_mse": 0.0003312754873417761
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.000324261012363547,
+            "train_mse": 0.0004161875763364163,
+            "validation_mse": 0.0003446818472980689
+          }
+        }
+      ]
+    }
+  ]
+}

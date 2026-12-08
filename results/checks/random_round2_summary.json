@@ -1,0 +1,313 @@
+{
+  "schema": "g1.coursework.random_round_report.v1",
+  "round": 2,
+  "role": "train",
+  "beta": 0,
+  "ls_iterations": 60,
+  "manifest_sha256": "d475525867850484b7fa6e9cfb168c0b56a489eb5cf26d863ebf5291b1472e0f",
+  "collection_ledger_sha256": "eb3b06f884190b85668abddf615c79b4f4cb4623f1503027f3025ddbdf143b9b",
+  "selective_budget_report_sha256": "c2ce50d8324db2effc92aeec155b45a84a199a1c2b83a79e15d5496e90c4b086",
+  "episodes": 78,
+  "visited_states": 69018,
+  "expert_calls": 35578,
+  "labels": 35578,
+  "requested_budget": 35578,
+  "budget_shortfall": 0,
+  "all_budgets_matched": true,
+  "query_fraction": 0.515488713089339,
+  "round1_expert_calls": 17279,
+  "round2_expert_calls": 35578,
+  "cumulative_expert_calls": 52857,
+  "all_replays_ok": true,
+  "reported_ls_warnings": 0,
+  "models": [
+    {
+      "motion": "karate",
+      "seed": 101,
+      "episodes": 13,
+      "visited_states": 8259,
+      "expert_calls": 2065,
+      "labels": 2065,
+      "requested_budget": 2065,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.2500302700084756,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 1899,
+      "round2_expert_calls": 2065,
+      "cumulative_expert_calls": 3964,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round2_v1/models/karate/seed_101/dagger_random/final.pt",
+          "checkpoint_sha256": "a8893a4f30177dc38d8c59342f5ce1261a6ccb14e8f2465894097ccb3eef522f",
+          "parent_sha256": "a3740c3516fdc7056f1d4f5a8be939ab91d61a856f5e02a3de5b3ca5c2ae99b0",
+          "restored_validation_mse": 0.0005219482130567114,
+          "wall_s": 6.068531322000126,
+          "base_samples": 36777,
+          "new_samples": 3964,
+          "train_samples": 40741,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0004432808870529481,
+            "train_mse": 0.002854183258600635,
+            "validation_mse": 0.000513419374999726
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.00045053976701915724,
+            "train_mse": 0.0005769495263600055,
+            "validation_mse": 0.0005219482130567114
+          }
+        }
+      ]
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "episodes": 13,
+      "visited_states": 5544,
+      "expert_calls": 3041,
+      "labels": 3041,
+      "requested_budget": 3041,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.5485209235209235,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 7487,
+      "round2_expert_calls": 3041,
+      "cumulative_expert_calls": 10528,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round2_v1/models/karate/seed_102/dagger_random/final.pt",
+          "checkpoint_sha256": "819a1eeb4b0927f480f7a19b9672b81144707095b2081b6a682971944bf97fe1",
+          "parent_sha256": "24237c4015529c4c32ab7a077aa7b51f0b728be37ac3913da8a6a3a7c153489b",
+          "restored_validation_mse": 0.0005491223934649908,
+          "wall_s": 6.3004630409996025,
+          "base_samples": 36777,
+          "new_samples": 10528,
+          "train_samples": 47305,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00045574386828049025,
+            "train_mse": 0.0029421346161667967,
+            "validation_mse": 0.0005324646756235005
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.00047265609199378895,
+            "train_mse": 0.0004626812223189483,
+            "validation_mse": 0.0005491223934649908
+          }
+        }
+      ]
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "episodes": 13,
+      "visited_states": 10908,
+      "expert_calls": 2809,
+      "labels": 2809,
+      "requested_budget": 2809,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.2575174184085075,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 612,
+      "round2_expert_calls": 2809,
+      "cumulative_expert_calls": 3421,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round2_v1/models/karate/seed_103/dagger_random/final.pt",
+          "checkpoint_sha256": "db062e1fb4ce84481d1102efc8cf906b04ffad4b35214c8c69fd4cfdcb32546c",
+          "parent_sha256": "6e7c7d491e0ba05d184332230789b1d0b2159eda7b1d59ba0371ea397e1d4f0f",
+          "restored_validation_mse": 0.0004848836489925451,
+          "wall_s": 6.039334750999842,
+          "base_samples": 36777,
+          "new_samples": 3421,
+          "train_samples": 40198,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0003885226594410809,
+            "train_mse": 0.0021111903490109753,
+            "validation_mse": 0.00046025609837060683
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.0004109179817936054,
+            "train_mse": 0.0004607141765106305,
+            "validation_mse": 0.0004848836489925451
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "episodes": 13,
+      "visited_states": 16122,
+      "expert_calls": 11163,
+      "labels": 11163,
+      "requested_budget": 11163,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.6924078898399703,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 2444,
+      "round2_expert_calls": 11163,
+      "cumulative_expert_calls": 13607,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round2_v1/models/dance/seed_101/dagger_random/final.pt",
+          "checkpoint_sha256": "ffcf0b73823aa0ef9d29507ff3b6fcfb1b43f45d1cb054ced1f079836e0fc1d3",
+          "parent_sha256": "12df3304fc6498fed400fff3cf3c5d75f2e4511fa33f5d0ad3172179fe4c4b16",
+          "restored_validation_mse": 0.0003790136921540336,
+          "wall_s": 6.625135399000101,
+          "base_samples": 37869,
+          "new_samples": 13607,
+          "train_samples": 51476,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00035063634650015716,
+            "train_mse": 0.0028864222842126448,
+            "validation_mse": 0.0003725176716042708
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.00035631076693177756,
+            "train_mse": 0.000533123286203832,
+            "validation_mse": 0.0003790136921540336
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "episodes": 13,
+      "visited_states": 14041,
+      "expert_calls": 8424,
+      "labels": 8424,
+      "requested_budget": 8424,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.5999572680008547,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 2093,
+      "round2_expert_calls": 8424,
+      "cumulative_expert_calls": 10517,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round2_v1/models/dance/seed_102/dagger_random/final.pt",
+          "checkpoint_sha256": "a5e63cec05cc77851ac6d25e66a877de80cc17ff1b6e0c7f5ae54ccfb9e702b0",
+          "parent_sha256": "9923e85494583bbb0a3195e6362cce8ef89392d1e4e93b92798c46d81f5610df",
+          "restored_validation_mse": 0.0003715764885739162,
+          "wall_s": 6.470400571000027,
+          "base_samples": 37869,
+          "new_samples": 10517,
+          "train_samples": 48386,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0003056560215591003,
+            "train_mse": 0.0029519076548800544,
+            "validation_mse": 0.0003262185264104742
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.000351330279397252,
+            "train_mse": 0.0004622445478206435,
+            "validation_mse": 0.0003715764885739162
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "episodes": 13,
+      "visited_states": 14144,
+      "expert_calls": 8076,
+      "labels": 8076,
+      "requested_budget": 8076,
+      "budget_shortfall": 0,
+      "budget_matched": true,
+      "query_fraction": 0.5709841628959276,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_replays_ok": true,
+      "reported_ls_warnings": 0,
+      "round1_expert_calls": 2744,
+      "round2_expert_calls": 8076,
+      "cumulative_expert_calls": 10820,
+      "branches": [
+        {
+          "method": "dagger_random",
+          "checkpoint": "outputs/random/round2_v1/models/dance/seed_103/dagger_random/final.pt",
+          "checkpoint_sha256": "8c04e75fd7bcd4048d8a2b2146fb40561c719ce32734515da7cc1950c64c419f",
+          "parent_sha256": "9bb350c3843b255d171a0250eb2fbfd6798730f79abb89b4aa05ae50dba232fc",
+          "restored_validation_mse": 0.0004357950613056294,
+          "wall_s": 6.509548332999657,
+          "base_samples": 37869,
+          "new_samples": 10820,
+          "train_samples": 48689,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.000324261012363547,
+            "train_mse": 0.0023817884307165992,
+            "validation_mse": 0.0003446818472980689
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.00041443202009629546,
+            "train_mse": 0.0005751040037597965,
+            "validation_mse": 0.0004357950613056294
+          }
+        }
+      ]
+    }
+  ]
+}

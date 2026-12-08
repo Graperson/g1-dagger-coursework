@@ -1,0 +1,319 @@
+{
+  "schema": "g1.coursework.selective_round1_report.v1",
+  "manifest_sha256": "1218ce368a1bcf1497f0e1320ad03da8b25daa983dd58c52c92445238823ef9c",
+  "collection_ledger_sha256": "a26a92a213cd95dbe6bd12141c304627111a180513c25be26bba08516673770d",
+  "role": "train",
+  "beta": 0,
+  "ls_iterations": 60,
+  "thresholds_rad": {
+    "karate": 0.07742471794207158,
+    "dance": 0.1052707597030109
+  },
+  "calibration_report_sha256": "cd1a5ed195322c944a770965faaa2035fb13745147c2c4f1831215e9d4ad0d5f",
+  "pilot_report_sha256": "2585e7d5f8f8a401cc4af03cf7bf65ae5fdf74306ceb9925e532225e4e9d1195",
+  "episodes": 78,
+  "visited_states": 36500,
+  "expert_calls": 17279,
+  "labels": 17279,
+  "skipped_queries": 19221,
+  "query_fraction": 0.4733972602739726,
+  "reduction_fraction": 0.5266027397260273,
+  "zero_label_episodes": 0,
+  "successes": 0,
+  "all_pairs_selection_ok": true,
+  "reported_ls_warnings": 0,
+  "reused_pilot_episodes": 12,
+  "new_episodes": 66,
+  "reused_pilot_expert_calls": 2652,
+  "new_expert_calls": 14627,
+  "models": [
+    {
+      "motion": "karate",
+      "seed": 101,
+      "episodes": 13,
+      "visited_states": 3818,
+      "expert_calls": 1899,
+      "labels": 1899,
+      "skipped_queries": 1919,
+      "query_fraction": 0.4973808276584599,
+      "reduction_fraction": 0.5026191723415401,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_pairs_selection_ok": true,
+      "reported_ls_warnings": 0,
+      "reused_pilot_episodes": 2,
+      "new_episodes": 11,
+      "reused_pilot_expert_calls": 674,
+      "new_expert_calls": 1225,
+      "branches": [
+        {
+          "method": "dagger_selective",
+          "checkpoint": "outputs/selective/round1_v1/models/karate/seed_101/dagger_selective/final.pt",
+          "checkpoint_sha256": "2801a829dabb1bce4433deb3a503b016b483cd4a4cfa2419dc77cfe670999492",
+          "parent_sha256": "37781affcd238ec77cede1faa73f569111cfa8c8d5538613f17ba8b2eb997c83",
+          "restored_validation_mse": 0.0005179089885014611,
+          "wall_s": 6.043520069000806,
+          "base_samples": 36777,
+          "new_samples": 1899,
+          "train_samples": 38676,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00046284809709414715,
+            "train_mse": 0.006955892736031472,
+            "validation_mse": 0.0005325774149259414
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.00044367921209802864,
+            "train_mse": 0.000492363895188124,
+            "validation_mse": 0.0005179089885014611
+          }
+        }
+      ]
+    },
+    {
+      "motion": "karate",
+      "seed": 102,
+      "episodes": 13,
+      "visited_states": 8782,
+      "expert_calls": 7487,
+      "labels": 7487,
+      "skipped_queries": 1295,
+      "query_fraction": 0.8525392849009338,
+      "reduction_fraction": 0.14746071509906622,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_pairs_selection_ok": true,
+      "reported_ls_warnings": 0,
+      "reused_pilot_episodes": 2,
+      "new_episodes": 11,
+      "reused_pilot_expert_calls": 764,
+      "new_expert_calls": 6723,
+      "branches": [
+        {
+          "method": "dagger_selective",
+          "checkpoint": "outputs/selective/round1_v1/models/karate/seed_102/dagger_selective/final.pt",
+          "checkpoint_sha256": "f20f01018751cbc8a55265d25244ecbd89c11a6c0da500d0432fdc565c33ac80",
+          "parent_sha256": "eed5d5d04f1823d15f9eb46965500a144a96bae1fc9f21288679765e12659ff1",
+          "restored_validation_mse": 0.0005529314106055679,
+          "wall_s": 6.221642012000302,
+          "base_samples": 36777,
+          "new_samples": 7487,
+          "train_samples": 44264,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00045630999387690505,
+            "train_mse": 0.003209973296339639,
+            "validation_mse": 0.0005261039557125567
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.00047773070095609985,
+            "train_mse": 0.0004666500031198565,
+            "validation_mse": 0.0005529314106055679
+          }
+        }
+      ]
+    },
+    {
+      "motion": "karate",
+      "seed": 103,
+      "episodes": 13,
+      "visited_states": 1017,
+      "expert_calls": 612,
+      "labels": 612,
+      "skipped_queries": 405,
+      "query_fraction": 0.6017699115044248,
+      "reduction_fraction": 0.3982300884955752,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_pairs_selection_ok": true,
+      "reported_ls_warnings": 0,
+      "reused_pilot_episodes": 2,
+      "new_episodes": 11,
+      "reused_pilot_expert_calls": 83,
+      "new_expert_calls": 529,
+      "branches": [
+        {
+          "method": "dagger_selective",
+          "checkpoint": "outputs/selective/round1_v1/models/karate/seed_103/dagger_selective/final.pt",
+          "checkpoint_sha256": "25989e7882946bf9a7c8987833c437a5054fafcb2f37c966d81a171dee0329b6",
+          "parent_sha256": "47d14240a3500820be6f202d6f405ee5c507270aa09387db282566c5a3147135",
+          "restored_validation_mse": 0.0004659135095040134,
+          "wall_s": 5.9712255940012255,
+          "base_samples": 36777,
+          "new_samples": 612,
+          "train_samples": 37389,
+          "validation_samples": 11316,
+          "updates": 1440,
+          "batch_size": 256,
+          "sample_draws": 368640,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00042518537959733785,
+            "train_mse": 0.006457180947656887,
+            "validation_mse": 0.0004941120634735871
+          },
+          "final": {
+            "updates": 1440,
+            "base_train_mse": 0.00039684686966754616,
+            "train_mse": 0.0004180996965420025,
+            "validation_mse": 0.0004659135095040134
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 101,
+      "episodes": 13,
+      "visited_states": 7246,
+      "expert_calls": 2444,
+      "labels": 2444,
+      "skipped_queries": 4802,
+      "query_fraction": 0.33728953905603093,
+      "reduction_fraction": 0.6627104609439691,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_pairs_selection_ok": true,
+      "reported_ls_warnings": 0,
+      "reused_pilot_episodes": 2,
+      "new_episodes": 11,
+      "reused_pilot_expert_calls": 386,
+      "new_expert_calls": 2058,
+      "branches": [
+        {
+          "method": "dagger_selective",
+          "checkpoint": "outputs/selective/round1_v1/models/dance/seed_101/dagger_selective/final.pt",
+          "checkpoint_sha256": "5eee2a73fc2f667fdab03027be182bd10bbe68298f6ae18d05e168fa6dae6b27",
+          "parent_sha256": "07dffc974f17a67891b6b37c1ff960cf9253e4499f913073a9af66fc2122901c",
+          "restored_validation_mse": 0.0003494777593033128,
+          "wall_s": 6.1329356740006915,
+          "base_samples": 37869,
+          "new_samples": 2444,
+          "train_samples": 40313,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0003050656131279865,
+            "train_mse": 0.0073373458070321905,
+            "validation_mse": 0.0003289604474356872
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.0003274114966196636,
+            "train_mse": 0.00040920912385563013,
+            "validation_mse": 0.0003494777593033128
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 102,
+      "episodes": 13,
+      "visited_states": 9564,
+      "expert_calls": 2093,
+      "labels": 2093,
+      "skipped_queries": 7471,
+      "query_fraction": 0.21884148891677122,
+      "reduction_fraction": 0.7811585110832288,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_pairs_selection_ok": true,
+      "reported_ls_warnings": 0,
+      "reused_pilot_episodes": 2,
+      "new_episodes": 11,
+      "reused_pilot_expert_calls": 347,
+      "new_expert_calls": 1746,
+      "branches": [
+        {
+          "method": "dagger_selective",
+          "checkpoint": "outputs/selective/round1_v1/models/dance/seed_102/dagger_selective/final.pt",
+          "checkpoint_sha256": "39594ad312a31b4304c7642257860fd999aaa0b39b146046daa92fc676783b9a",
+          "parent_sha256": "1ee66d9e0fbe87245103801994275b52b8b779f1bad43539cc70c41b1642c683",
+          "restored_validation_mse": 0.0003721947594426431,
+          "wall_s": 6.12210520500048,
+          "base_samples": 37869,
+          "new_samples": 2093,
+          "train_samples": 39962,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.0002980837273668204,
+            "train_mse": 0.006638085963306404,
+            "validation_mse": 0.0003227791042777752
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.00035238648356608474,
+            "train_mse": 0.0004271472964390738,
+            "validation_mse": 0.0003721947594426431
+          }
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "seed": 103,
+      "episodes": 13,
+      "visited_states": 6073,
+      "expert_calls": 2744,
+      "labels": 2744,
+      "skipped_queries": 3329,
+      "query_fraction": 0.4518359953894286,
+      "reduction_fraction": 0.5481640046105714,
+      "zero_label_episodes": 0,
+      "successes": 0,
+      "all_pairs_selection_ok": true,
+      "reported_ls_warnings": 0,
+      "reused_pilot_episodes": 2,
+      "new_episodes": 11,
+      "reused_pilot_expert_calls": 398,
+      "new_expert_calls": 2346,
+      "branches": [
+        {
+          "method": "dagger_selective",
+          "checkpoint": "outputs/selective/round1_v1/models/dance/seed_103/dagger_selective/final.pt",
+          "checkpoint_sha256": "3339b8937ff4df4b222170ba9039be81137599b74dbb0733a76eaaccae23670e",
+          "parent_sha256": "8a43c66d946e01863d625b698ca54a6d1122e2799d488c3bdcc247000c5db200",
+          "restored_validation_mse": 0.00037683846989794586,
+          "wall_s": 6.144170805999238,
+          "base_samples": 37869,
+          "new_samples": 2744,
+          "train_samples": 40613,
+          "validation_samples": 11652,
+          "updates": 1480,
+          "batch_size": 256,
+          "sample_draws": 378880,
+          "initial": {
+            "updates": 0,
+            "base_train_mse": 0.00030800130622259586,
+            "train_mse": 0.00790952133634318,
+            "validation_mse": 0.0003312754873417761
+          },
+          "final": {
+            "updates": 1480,
+            "base_train_mse": 0.0003537188102509502,
+            "train_mse": 0.0004699821964816522,
+            "validation_mse": 0.00037683846989794586
+          }
+        }
+      ]
+    }
+  ]
+}

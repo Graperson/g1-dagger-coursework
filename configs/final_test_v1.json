@@ -1,0 +1,31 @@
+{
+  "schema": "g1.coursework.final_test_protocol.v1",
+  "role": "test",
+  "rounds": 2,
+  "config_sha256": "a0e136a1f5e51d68834e18d89f606ca282ad02fe4fe67ecf1f9762f012e8d1ef",
+  "validation_manifest_sha256": "7f778948507b038096e85148be1054787b9a589b9908ca140615f29897c2c649",
+  "validation_summary_sha256": "5c742e3724c2a30ebeda53b8e5394e235fb0ef01faaee59048b35c891a108338",
+  "reported_validation_log_sha256": "8c0c79fc4e1474b3224545eb85486bf1a0ee28b0e341070da4511ce305b61ef7",
+  "methods": [
+    "bc_initial",
+    "bc_control",
+    "dagger_full",
+    "dagger_selective",
+    "dagger_random"
+  ],
+  "targets": {
+    "minimum_label_reduction_fraction": 0.5,
+    "minimum_duration_ratio": 0.9,
+    "minimum_success_delta_pp": -10
+  },
+  "primary": "mean_duration_s",
+  "student_episodes": 480,
+  "expert_episodes": 32,
+  "thresholds_rad": {
+    "karate": 0.07742471794207158,
+    "dance": 0.1052707597030109
+  },
+  "ablation": "descriptive selective minus random mean duration per motion, matched labels per seed and round",
+  "stopping": "all frozen starts; retain classified failures; no changes or retuning based on test",
+  "cost_scope": "additional training labels only; separate development, calibration and expert evaluation"
+}

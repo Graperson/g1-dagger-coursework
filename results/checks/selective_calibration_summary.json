@@ -1,0 +1,461 @@
+{
+  "schema": "g1.coursework.selective_calibration_report.v1",
+  "manifest_sha256": "0e2ee87ae78d679bcdaae3077d9e74b2869bc2ab8d64d0342c80d64f52163890",
+  "role": "train",
+  "new_expert_calls": 0,
+  "historical_episodes": 156,
+  "historical_states": 124534,
+  "interpretation": "counterfactual query counts on fixed Full DAgger trajectories, not trained Selective DAgger",
+  "motions": [
+    {
+      "motion": "karate",
+      "chosen_threshold_rad": 0.07742471794207158,
+      "chosen_quantile": 0.6,
+      "candidates": [
+        {
+          "quantile": 0.5,
+          "threshold_rad": 0.07453006357429713,
+          "episodes": 78,
+          "visited_states": 43194,
+          "would_query": 21597,
+          "query_fraction": 0.5,
+          "reduction_fraction": 0.5,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 46,
+          "max_labels_per_episode": 698,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 13617,
+              "would_query": 11475,
+              "query_fraction": 0.8426966292134831,
+              "reduction_fraction": 0.1573033707865169,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 46,
+              "max_labels_per_episode": 698
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 29577,
+              "would_query": 10122,
+              "query_fraction": 0.34222537782736584,
+              "reduction_fraction": 0.6577746221726342,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 185,
+              "max_labels_per_episode": 598
+            }
+          ]
+        },
+        {
+          "quantile": 0.6,
+          "threshold_rad": 0.07742471794207158,
+          "episodes": 78,
+          "visited_states": 43194,
+          "would_query": 17277,
+          "query_fraction": 0.3999861091818308,
+          "reduction_fraction": 0.6000138908181691,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 38,
+          "max_labels_per_episode": 694,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 13617,
+              "would_query": 9998,
+              "query_fraction": 0.7342292722332379,
+              "reduction_fraction": 0.26577072776676214,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 38,
+              "max_labels_per_episode": 694
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 29577,
+              "would_query": 7279,
+              "query_fraction": 0.24610339114852758,
+              "reduction_fraction": 0.7538966088514725,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 117,
+              "max_labels_per_episode": 335
+            }
+          ]
+        },
+        {
+          "quantile": 0.7,
+          "threshold_rad": 0.08172842133495033,
+          "episodes": 78,
+          "visited_states": 43194,
+          "would_query": 12958,
+          "query_fraction": 0.2999953697272769,
+          "reduction_fraction": 0.7000046302727231,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 29,
+          "max_labels_per_episode": 646,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 13617,
+              "would_query": 7319,
+              "query_fraction": 0.5374899023279723,
+              "reduction_fraction": 0.46251009767202766,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 29,
+              "max_labels_per_episode": 646
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 29577,
+              "would_query": 5639,
+              "query_fraction": 0.19065490076748826,
+              "reduction_fraction": 0.8093450992325117,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 46,
+              "max_labels_per_episode": 301
+            }
+          ]
+        },
+        {
+          "quantile": 0.8,
+          "threshold_rad": 0.08830565913932027,
+          "episodes": 78,
+          "visited_states": 43194,
+          "would_query": 8638,
+          "query_fraction": 0.19998147890910775,
+          "reduction_fraction": 0.8000185210908922,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 20,
+          "max_labels_per_episode": 452,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 13617,
+              "would_query": 3423,
+              "query_fraction": 0.2513769552764926,
+              "reduction_fraction": 0.7486230447235074,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 27,
+              "max_labels_per_episode": 452
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 29577,
+              "would_query": 5215,
+              "query_fraction": 0.17631943740068295,
+              "reduction_fraction": 0.8236805625993171,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 20,
+              "max_labels_per_episode": 283
+            }
+          ]
+        }
+      ],
+      "chosen_by_round_seed": [
+        {
+          "round": 1,
+          "seed": 101,
+          "episodes": 13,
+          "visited_states": 3818,
+          "would_query": 1899,
+          "query_fraction": 0.4973808276584599,
+          "reduction_fraction": 0.5026191723415401,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 94,
+          "max_labels_per_episode": 577
+        },
+        {
+          "round": 1,
+          "seed": 102,
+          "episodes": 13,
+          "visited_states": 8782,
+          "would_query": 7487,
+          "query_fraction": 0.8525392849009338,
+          "reduction_fraction": 0.14746071509906622,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 190,
+          "max_labels_per_episode": 694
+        },
+        {
+          "round": 1,
+          "seed": 103,
+          "episodes": 13,
+          "visited_states": 1017,
+          "would_query": 612,
+          "query_fraction": 0.6017699115044248,
+          "reduction_fraction": 0.3982300884955752,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 38,
+          "max_labels_per_episode": 74
+        },
+        {
+          "round": 2,
+          "seed": 101,
+          "episodes": 13,
+          "visited_states": 9712,
+          "would_query": 2148,
+          "query_fraction": 0.22116968698517298,
+          "reduction_fraction": 0.7788303130148271,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 124,
+          "max_labels_per_episode": 234
+        },
+        {
+          "round": 2,
+          "seed": 102,
+          "episodes": 13,
+          "visited_states": 9027,
+          "would_query": 2355,
+          "query_fraction": 0.26088401462279825,
+          "reduction_fraction": 0.7391159853772018,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 117,
+          "max_labels_per_episode": 335
+        },
+        {
+          "round": 2,
+          "seed": 103,
+          "episodes": 13,
+          "visited_states": 10838,
+          "would_query": 2776,
+          "query_fraction": 0.25613581841668204,
+          "reduction_fraction": 0.743864181583318,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 194,
+          "max_labels_per_episode": 314
+        }
+      ]
+    },
+    {
+      "motion": "dance",
+      "chosen_threshold_rad": 0.1052707597030109,
+      "chosen_quantile": 0.6,
+      "candidates": [
+        {
+          "quantile": 0.5,
+          "threshold_rad": 0.10091640553491542,
+          "episodes": 78,
+          "visited_states": 81340,
+          "would_query": 40670,
+          "query_fraction": 0.5,
+          "reduction_fraction": 0.5,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 141,
+          "max_labels_per_episode": 1344,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 22883,
+              "would_query": 9293,
+              "query_fraction": 0.4061093388104707,
+              "reduction_fraction": 0.5938906611895294,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 141,
+              "max_labels_per_episode": 303
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 58457,
+              "would_query": 31377,
+              "query_fraction": 0.5367535111278375,
+              "reduction_fraction": 0.46324648887216247,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 507,
+              "max_labels_per_episode": 1344
+            }
+          ]
+        },
+        {
+          "quantile": 0.6,
+          "threshold_rad": 0.1052707597030109,
+          "episodes": 78,
+          "visited_states": 81340,
+          "would_query": 32536,
+          "query_fraction": 0.4,
+          "reduction_fraction": 0.6,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 95,
+          "max_labels_per_episode": 1139,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 22883,
+              "would_query": 7281,
+              "query_fraction": 0.318183804571079,
+              "reduction_fraction": 0.681816195428921,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 95,
+              "max_labels_per_episode": 282
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 58457,
+              "would_query": 25255,
+              "query_fraction": 0.43202695998768326,
+              "reduction_fraction": 0.5679730400123167,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 378,
+              "max_labels_per_episode": 1139
+            }
+          ]
+        },
+        {
+          "quantile": 0.7,
+          "threshold_rad": 0.11145796073620422,
+          "episodes": 78,
+          "visited_states": 81340,
+          "would_query": 24402,
+          "query_fraction": 0.3,
+          "reduction_fraction": 0.7,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 56,
+          "max_labels_per_episode": 923,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 22883,
+              "would_query": 4874,
+              "query_fraction": 0.21299654765546475,
+              "reduction_fraction": 0.7870034523445353,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 56,
+              "max_labels_per_episode": 219
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 58457,
+              "would_query": 19528,
+              "query_fraction": 0.33405751235951214,
+              "reduction_fraction": 0.6659424876404878,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 304,
+              "max_labels_per_episode": 923
+            }
+          ]
+        },
+        {
+          "quantile": 0.8,
+          "threshold_rad": 0.12025974384366149,
+          "episodes": 78,
+          "visited_states": 81340,
+          "would_query": 16268,
+          "query_fraction": 0.2,
+          "reduction_fraction": 0.8,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 37,
+          "max_labels_per_episode": 682,
+          "by_round": [
+            {
+              "round": 1,
+              "episodes": 39,
+              "visited_states": 22883,
+              "would_query": 2987,
+              "query_fraction": 0.1305335838832321,
+              "reduction_fraction": 0.8694664161167679,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 37,
+              "max_labels_per_episode": 145
+            },
+            {
+              "round": 2,
+              "episodes": 39,
+              "visited_states": 58457,
+              "would_query": 13281,
+              "query_fraction": 0.2271926373231606,
+              "reduction_fraction": 0.7728073626768394,
+              "zero_label_episodes": 0,
+              "min_labels_per_episode": 192,
+              "max_labels_per_episode": 682
+            }
+          ]
+        }
+      ],
+      "chosen_by_round_seed": [
+        {
+          "round": 1,
+          "seed": 101,
+          "episodes": 13,
+          "visited_states": 7246,
+          "would_query": 2444,
+          "query_fraction": 0.33728953905603093,
+          "reduction_fraction": 0.6627104609439691,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 164,
+          "max_labels_per_episode": 202
+        },
+        {
+          "round": 1,
+          "seed": 102,
+          "episodes": 13,
+          "visited_states": 9564,
+          "would_query": 2093,
+          "query_fraction": 0.21884148891677122,
+          "reduction_fraction": 0.7811585110832288,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 95,
+          "max_labels_per_episode": 242
+        },
+        {
+          "round": 1,
+          "seed": 103,
+          "episodes": 13,
+          "visited_states": 6073,
+          "would_query": 2744,
+          "query_fraction": 0.4518359953894286,
+          "reduction_fraction": 0.5481640046105714,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 124,
+          "max_labels_per_episode": 282
+        },
+        {
+          "round": 2,
+          "seed": 101,
+          "episodes": 13,
+          "visited_states": 22137,
+          "would_query": 10052,
+          "query_fraction": 0.45408140217735016,
+          "reduction_fraction": 0.5459185978226498,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 578,
+          "max_labels_per_episode": 1020
+        },
+        {
+          "round": 2,
+          "seed": 102,
+          "episodes": 13,
+          "visited_states": 19937,
+          "would_query": 8472,
+          "query_fraction": 0.4249385564528264,
+          "reduction_fraction": 0.5750614435471736,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 428,
+          "max_labels_per_episode": 1139
+        },
+        {
+          "round": 2,
+          "seed": 103,
+          "episodes": 13,
+          "visited_states": 16383,
+          "would_query": 6731,
+          "query_fraction": 0.4108527131782946,
+          "reduction_fraction": 0.5891472868217054,
+          "zero_label_episodes": 0,
+          "min_labels_per_episode": 378,
+          "max_labels_per_episode": 764
+        }
+      ]
+    }
+  ]
+}
